@@ -11,6 +11,13 @@ Mein Deutschpatch für Heroes III bringt deutsche Texte und Sprachausgabe in die
 
 [Anleitung und Hörproben](https://github.com/Saryx22/heroes3-hota-deutsch#readme) · [Download](https://github.com/Saryx22/heroes3-hota-deutsch/releases)
 
+### [Yuri spricht Deutsch (YSD)](https://github.com/Saryx22/mental-omega-deutsch)
+
+**Command & Conquer · Alarmstufe Rot 2 – Yuris Rache · Mental Omega**  
+Mein Deutschpatch für Mental Omega 3.3.6 übersetzt Einsatzbefehle, Missionsmeldungen, Menüs und Kartennamen. Wer lieber die Originalstimmen hört, kann die 3.043 deutschen Funksprüche und Systemmeldungen separat abschalten.
+
+[Anleitung und Hörproben](https://github.com/Saryx22/mental-omega-deutsch#readme) · [Download](https://github.com/Saryx22/mental-omega-deutsch/releases/latest)
+
 ### [NFS HP2 Redrive](https://github.com/Saryx22/NFS-HP2-Redrive)
 
 **Need for Speed: Hot Pursuit 2 · hp2recomp**  
